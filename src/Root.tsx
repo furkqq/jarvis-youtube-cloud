@@ -1,0 +1,14 @@
+import React from "react";
+import { Composition } from "remotion";
+import { Short } from "./Short";
+
+export const Root: React.FC = () => (
+  <Composition
+    id="Short"
+    component={Short}
+    durationInFrames={1650}
+    fps={30}
+    width={1080}
+    height={1920}
+  />
+);
