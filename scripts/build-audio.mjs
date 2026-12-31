@@ -32,7 +32,7 @@ const timed = durations.map((b) => {
   cursor = item.end + gap;
   return item;
 });
-const list = timed.map((b) => `file '${path.join(audioDir, b.file)}'`).join("\\n");
+const list = timed.map((b) => `file '${path.join(audioDir, b.file)}'`).join("\n");
 fs.writeFileSync(path.join(audioDir, "concat.txt"), list + "\n");
 run("ffmpeg", ["-y", "-f", "concat", "-safe", "0", "-i", path.join(audioDir, "concat.txt"), "-ar", "48000", "-ac", "2", path.join(audioDir, "narration.wav")]);
 fs.writeFileSync(path.join(root, "src", "timing.json"), JSON.stringify({ beats: timed, duration: cursor }, null, 2));
