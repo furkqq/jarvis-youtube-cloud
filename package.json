@@ -1,0 +1,19 @@
+{
+  "name": "jarvis-shorts-studio",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build:audio": "node scripts/build-audio.mjs",
+    "render": "remotion render src/index.tsx Short out/short.mp4 --codec h264 --crf 18"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.300",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.300"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.18",
+    "typescript": "^5.7.3"
+  }
+}
